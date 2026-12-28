@@ -32,6 +32,16 @@ At the HIVE, we investigate avenues of multimodal interaction for developing enr
 | Immersive visualization techniques for various applications. | Modeling high-realism force feedback for various applications. | Cognitive state estimation and neurofeedback for enhanced experiences. | Out-of-the-box solutions for conventional problems in CG and CV. |
 | [10 papers](https://shahzadrasool.github.io/publications#vr-and-ar) | [14 papers](https://shahzadrasool.github.io/publications#haptics) | [4 papers](https://shahzadrasool.github.io/publications#brain-and-cognition) | [17 papers](https://shahzadrasool.github.io/publications#graphics-and-vision) |
 
+## Highlights
+<div style="position: relative; width: 100%; max-width: 720px; aspect-ratio: 16 / 9;">
+  <iframe 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    src="https://youtu.be/Lqlxcklx__s" 
+    title="YouTube video player" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
 ## Research funding
 
 **PKR 73,505,783** across **8 projects** (7 as Principal Investigator, 1 as Co-Principal Investigator).
