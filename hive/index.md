@@ -34,13 +34,7 @@ At the HIVE, we investigate avenues of multimodal interaction for developing enr
 
 ## Highlights
 <div style="position: relative; width: 100%; max-width: 720px; aspect-ratio: 16 / 9;">
-  <iframe 
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
-    src="https://youtu.be/Lqlxcklx__s" 
-    title="YouTube video player" 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    allowfullscreen>
-  </iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Lqlxcklx__s?si=OXXE1SBT36RE2uTx&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 ## Research funding
 
